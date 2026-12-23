@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /checkout.html
+Disallow: /welcome.html
+Sitemap: https://psipm.com/sitemap.xml

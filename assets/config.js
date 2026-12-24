@@ -22,6 +22,17 @@ window.PSI = {
     "book-pmp-bundle": "$51"   // PMP Exam Study Book + The Complete PMP Visual System ($68 separately, 25% off)
   },
 
+  // Printed copies (coil bound, printed and shipped by Lulu). Paste each book's Lulu Direct Checkout Link into url.
+  // While a url is empty, that book shows the eBook only. Shipping and sales tax are added at Lulu's checkout.
+  print: {
+    "book-capm-visual": { price: "$39", url: "https://svc.lulu.com/?items=2aef1bf2-f420-44c2-9ea0-3af381b5b54d" },
+    "book-pmp-study":   { price: "$59", url: "https://svc.lulu.com/?items=10b332d2-f264-448d-9ddc-d1080d1bedb9" },
+    "book-pmp-visual":  { price: "$45", url: "https://svc.lulu.com/?items=8f106b37-2a13-4fea-a5d9-a9fe754d1e75" },
+    // The bundle link opens one cart with both bundle products (Study Book $50 + Visual Book $39 in the
+    // "PSI Project Management Bundle" channel). Keep this price equal to their total.
+    "book-pmp-bundle":  { price: "$89", url: "https://svc.lulu.com/?items=323c6ccf-02b7-4fab-b9c2-eb944af0368e&items=c9ef6451-12b9-4d82-9ae7-20d66d89bbe2" }   // $104 separately
+  },
+
   // Class dates students can choose at checkout, one list per course. Leave a list empty to hide the
   // choice. Each class is { date: "how it appears to students", code: "its class code" }, for example
   // { date: "Nov 9-13, 2026 (8:00 AM to 5:00 PM ET)", code: "D26-PMP-009" }. A plain "date" string still works but

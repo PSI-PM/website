@@ -54,10 +54,14 @@ a.book-card:hover{transform:translateY(-4px)}
 </div>
 <div class="price-card">
 <div class="book-card"><div class="bc-cover"><img src="assets/books/capm-visual-guide.jpg" alt="Cover of A Visual Study Guide for the CAPM Exam" width="700" height="906"></div><div class="bc-body"><h3>A Visual Study Guide for the CAPM Exam</h3><p>Learn - Understand - Apply</p></div></div>
-<p class="label">Price</p>
-<p class="price"><span data-site="price:book-capm-visual" data-fallback="$29"></span></p>
-<p class="price-note">136-page digital flipbook. Read it anytime in the PSI PM LMS, on any device.</p><p class="alt" style="margin-top:-4px"><a href="#inside">See what&rsquo;s inside</a></p>
-<a class="btn btn-primary btn-block" href="checkout.html?program=book-capm-visual">Buy now</a>
+<div data-fmt-box="book-capm-visual"><p class="label" data-fmt-label="Choose a format">Price</p>
+<div class="fmt" role="group" aria-label="Format" hidden><button type="button" data-fmt="ebook" aria-pressed="true"><b>eBook</b><span data-site="price:book-capm-visual" data-fallback="$29">$29</span></button><button type="button" data-fmt="print" aria-pressed="false"><b>Printed copy</b><span data-print-price="book-capm-visual"></span></button></div>
+<div class="fmt-pane" data-pane="ebook"><p class="price" data-fmt-solo><span data-site="price:book-capm-visual" data-fallback="$29"></span></p>
+<p class="price-note">136-page digital flipbook. Read it anytime in the PSI PM LMS, on any device.</p>
+<a class="btn btn-primary btn-block" href="checkout.html?program=book-capm-visual">Buy the eBook<span data-print-only="book-capm-visual" hidden> &middot; <span data-site="price:book-capm-visual" data-fallback="$29"></span></span></a></div>
+<div class="fmt-pane" data-pane="print" hidden><ul class="ship"><li>136 pages, full color, 8.5 &times; 11 in</li><li>53 visual pages plus 46 blank project forms to write in</li><li>Coil bound, so it lies flat on your desk</li><li>Printed on demand and shipped to you</li></ul><a class="btn btn-primary btn-block" data-print-link="book-capm-visual" href="#" target="_blank" rel="noopener">Order the printed copy &middot; <span data-print-price="book-capm-visual"></span> &#8599;</a>
+<p class="price-note" style="margin-top:8px">Shipping and sales tax are added at checkout. Checkout opens in a new tab with our print partner, Lulu.</p></div></div>
+<p class="alt" style="margin-top:6px"><a href="#inside">See what&rsquo;s inside</a></p>
 <p class="alt">Already bought it? <a href="https://psi-pm.github.io/LMS/" data-lms="home">Sign in to the LMS</a></p>
 </div>
 </div>
@@ -121,6 +125,7 @@ a.book-card:hover{transform:translateY(-4px)}
 </div></footer>
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/book-format.js"></script>
 <script src="assets/pdu-lms-checkout.js"></script>
 <script src="assets/newsletter-popup.js"></script>
 </body>

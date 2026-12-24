@@ -815,3 +815,16 @@ label.agree-open{display:inline-block;color:var(--link);text-decoration:underlin
 
 /* Header nav: room for the Study Guides tab. Tighter spacing on mid-width screens; the menu button takes over at 1200px and below. */
 @media (min-width:1201px) and (max-width:1519px){.nav{gap:6px 10px;font-size:14px}.brand span{font-size:15.5px}.nav .btn{padding-left:16px;padding-right:16px}}
+
+/* eBook / printed copy choice (study guides) */
+.fmt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 14px}
+.fmt[hidden],.fmt-pane[hidden],[data-print-only][hidden]{display:none}
+.fmt button{font:inherit;cursor:pointer;text-align:left;padding:10px 12px;border:1px solid var(--line-2);background:transparent;color:var(--muted,#B4C3E0);border-radius:6px}
+.fmt button b{display:block;color:var(--text,#F2F6FF);font-size:15px;font-weight:600}
+.fmt button span{font-size:20px;font-weight:700;color:var(--text,#F2F6FF)}
+.fmt button small{margin-left:4px;text-decoration:line-through;color:var(--muted,#B4C3E0)}
+.fmt button[aria-pressed=true]{border:2px solid #E3B341;background:rgba(227,179,65,.08);padding:9px 11px}
+.fmt button:focus-visible{outline:2px solid #E3B341;outline-offset:2px}
+.ship{list-style:none;padding:0;margin:0 0 14px;font-size:14.5px;color:var(--muted,#B4C3E0)}
+.ship li{padding-left:22px;position:relative;margin:4px 0}
+.ship li:before{content:"\2713";position:absolute;left:0;color:#E3B341}

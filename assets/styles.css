@@ -813,7 +813,7 @@ label.agree-open{display:inline-block;color:var(--link);text-decoration:underlin
 @media (prefers-reduced-motion:reduce){.vbg,.vshade{display:none}}
 @media print{.vbg,.vshade{display:none}}
 
-/* Header nav: room for the Study Guides tab. Tighter spacing on mid-width screens; the menu button takes over at 1200px and below. */
+/* Header nav: room for the Guides tab. Tighter spacing on mid-width screens; the menu button takes over at 1200px and below. */
 @media (min-width:1201px) and (max-width:1519px){.nav{gap:6px 10px;font-size:14px}.brand span{font-size:15.5px}.nav .btn{padding-left:16px;padding-right:16px}}
 
 /* eBook / printed copy choice (study guides) */
